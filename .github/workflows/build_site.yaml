@@ -3,6 +3,9 @@ on:
   push:
     branches:
     - master
+  pull_request:
+    branches:
+    - master
   workflow_dispatch:
 
 jobs:
@@ -28,8 +31,4 @@ jobs:
       with: 
         documentation_path: ./source
         publish: true  # handled optionally in next step
-    - name: Push changes
-      uses: ad-m/github-push-action@master
-      with:
         github_token: ${{ secrets.GITHUB_TOKEN }}
-        branch: gh-pages
