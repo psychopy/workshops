@@ -25,7 +25,10 @@ jobs:
       run: |
         uv pip install -r ./requirements.txt --system
     - name: Build and Commit
-      uses: sphinx-notes/pages@v2
+      uses: sphinx-notes/pages@v3
+      with: 
+        documentation_path: ./source
+        publish: false  # handled optionally in next step
     - name: Push changes
       uses: ad-m/github-push-action@master
       if: github.event_name == 'push' # if this is push not pull-request
