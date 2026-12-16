@@ -13,6 +13,7 @@ permissions:
 
 jobs:
   build:
+    if: github.repository_owner == 'psychopy' # only run on the main repository
     environment:
       name: github-pages
     runs-on: ubuntu-latest
