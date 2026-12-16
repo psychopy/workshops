@@ -1,11 +1,9 @@
 name: Pages
 on:
   push:
-    branches:
-    - master
+    branches: [master]
   pull_request:
-    branches:
-    - master
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -37,5 +35,5 @@ jobs:
       uses: sphinx-notes/pages@v3
       with: 
         documentation_path: ./source
-        publish: ${{ github.event_name == 'push' && 'true' || 'false' }}  # only publish if push (not pull request)
+        publish: ${{ github.event_name == 'push' }}  # only publish if push (not pull request)
         github_token: ${{ secrets.GITHUB_TOKEN }}
