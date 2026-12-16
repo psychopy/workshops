@@ -37,5 +37,5 @@ jobs:
       uses: sphinx-notes/pages@v3
       with: 
         documentation_path: ./source
-        publish: true  # handled optionally in next step
+        publish: ${{ github.event_name == 'push' && 'true' || 'false' }}  # only publish if push (not pull request)
         github_token: ${{ secrets.GITHUB_TOKEN }}
