@@ -12,9 +12,14 @@
         Want to stay in the loop on training events? Click here to join the mailing list
 
     .. grid-item-card:: :octicon:`info` News
-        :link: https://www.eventbrite.co.uk/e/building-inclusive-computational-skills-online-panel-discussion-tickets-1981353031253
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-april-13th-16th-tickets-2002616191939?aff=oddtdtcreator
 
-        Workshop collaboration with Women in Cognitive Science (WiCS) Europe! Join the WiCS community and join our training sessions.
+        Join our virtual PsychoPy workshop, 13-16 April 2027, 13:00-17:00 UK time each day.
+
+    .. grid-item-card:: :octicon:`info` News
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-may-1013-americas-hours-tickets-2006920442067?aff=oddtdtcreator
+
+        Join our virtual PsychoPy workshop for the Americas, 10-13 May 2027, 9:00-13:00 PDT (17:00-21:00 UK time).
 
     .. grid-item-card:: :octicon:`info` News
         :link: https://www.youtube.com/playlist?list=PLFB5A1BE51964D587
