@@ -12,9 +12,14 @@
         Want to stay in the loop on training events? Click here to join the mailing list
 
     .. grid-item-card:: :octicon:`info` News
-        :link: https://www.eventbrite.co.uk/e/building-inclusive-computational-skills-online-panel-discussion-tickets-1981353031253
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-april-13th-16th-tickets-2002616191939?aff=oddtdtcreator
 
-        Workshop collaboration with Women in Cognitive Science (WiCS) Europe! Join the WiCS community and join our training sessions.
+        Join our virtual PsychoPy workshop, 13-16 April 2027, 13:00-17:00 UK time each day.
+
+    .. grid-item-card:: :octicon:`info` News
+        :link: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-may-1013-americas-hours-tickets-2006920442067?aff=oddtdtcreator
+
+        Join our virtual PsychoPy workshop for the Americas, 10-13 May 2027, 9:00-13:00 PDT (17:00-21:00 UK time).
 
     .. grid-item-card:: :octicon:`info` News
         :link: https://www.youtube.com/playlist?list=PLFB5A1BE51964D587
@@ -41,11 +46,12 @@ Want to stay in the loop on workshops and training events? Join the mailing list
 ==================================================================================
 
 **Next dates**
-- April 13th - 16th 2027
+- April 13-16, 2027 (13:00-17:00 UK time)
+- May 10-13, 2027 - Americas hours (9:00-13:00 PDT / 17:00-21:00 UK time)
 
 Join us for an intensive, hands-on course in designing behavioural experiments — delivered by the creators of PsychoPy and Pavlovia.org.
 
-**Format:** Four half-day sessions (13:00–17:00 UK time), covering two full days worth of post-graduate level training.
+**Format:** Four half-day sessions per workshop, covering two full days worth of post-graduate level training.
 
 **Who is it for:** This workshop is ideal for beginners, PhD students, faculty, and industry researchers interested in using PsychoPy. No prior experience is required, though downloading the software in advance for familiarization is recommended. Experienced users will also benefit from advanced tips and best practices. Bespoke training options are available on request.
 
@@ -63,7 +69,12 @@ Whether you’re starting out with behavioural research or looking to refine you
       .. button-link:: https://www.eventbrite.com/e/official-virtual-psychopy-workshop-2027-april-13th-16th-tickets-2002616191939?keep_tld=true
                 :color: primary
 
-                Purchase Tickets
+                Purchase April Tickets
+
+      .. button-link:: https://www.eventbrite.co.uk/e/official-virtual-psychopy-workshop-2027-may-1013-americas-hours-tickets-2006920442067?aff=oddtdtcreator
+                :color: primary
+
+                Purchase May Tickets (Americas Hours)
 
 Interested in attending but these times don't work for you? Let us know what timezones work for you in `this form <https://run.pavlovia.org/pavlovia/survey-2026.2.0/?surveyId=d769c52a-294e-451f-b052-5f2938a138b0>`_ — if we get enough requests, we will make something work!
 
